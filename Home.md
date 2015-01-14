@@ -1,1 +1,1 @@
-[google](www.google.com) check the [app](rpi-roomfinder.appspot.com) out
+check the app at http://rpi-roomfinder.appspot.com/
