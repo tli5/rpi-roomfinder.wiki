@@ -1,1 +1,1 @@
-check the app out at rpi-roomfinder.appspot.com
+check the [app](rpi-roomfinder.appspot.com) out
