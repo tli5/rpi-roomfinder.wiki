@@ -1,1 +1,1 @@
-check the app at http://rpi-roomfinder.appspot.com/
+Try the app [here](http://rpi-roomfinder.appspot.com/)
