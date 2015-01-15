@@ -10,5 +10,5 @@ Take a look at our user interface:
 * Each marker, upon being clicked, displays an info-window that are showing available classrooms. The classrooms are categorized per their period of availability and these categories are then sorted. Each category is a collapsible panel to help users better navigate around the info-window. 
 ![roomfinder_2](http://rpi-roomfinder.appspot.com/images/roomfinder_2.png)
 
-* If the user drag the map too far away from RPI campus, they can simply close a random info-window opened previously to let the map's camera slide back to rpi campus.
+* If the user drags the map too far away from RPI campus, they can simply close a random info-window opened previously to let the map's camera slide back to RPI.
 ![roomfinder_3](http://rpi-roomfinder.appspot.com/images/roomfinder_3.png)
