@@ -4,4 +4,4 @@ rpi-roomfinder aims to help students evade from the generally crowded studying p
 
 Take a look at our user interface:
 * Users will see markers of various colors on the initial Google Map (centered at RPI Troy campus). The priorities of these markers are set below
-![gold_1](http://rpi-roomfinder.appspot.com/images/gold_1.png) > 
+ ![gold_1](http://rpi-roomfinder.appspot.com/images/gold_1.png) > 
